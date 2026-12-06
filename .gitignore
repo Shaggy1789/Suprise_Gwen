@@ -1,0 +1,51 @@
+# Unity generated
+[Ll]ibrary/
+[Ll]ocal[Ss]ettings/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emory[Cc]aptures/
+
+# Unity Editor
+*.userprefs
+*.csproj
+*.sln
+*.slnx
+*.vspref
+*.vsconfig
+.vs/
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity 2017.1+ package manager
+[Pp]ackages/
+# Unity 2019.3+ package manager
+[Uu]nity[Pp]ackage[Mm]anager/
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# OS generated
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
